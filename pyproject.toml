@@ -1,0 +1,19 @@
+[project]
+name = "first-agent"
+version = "0.1.0"
+description = "A multi-agent research assistant built with the Claude Agent SDK"
+readme = "README.md"
+authors = [
+    { name = "Amit Tiwari" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "claude-agent-sdk>=0.2.205",
+]
+
+[project.scripts]
+first-agent = "first_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
